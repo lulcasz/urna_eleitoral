@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+
+</head>
+
+<body>
+
+    <div class="urn">
+        <div class="screen">
+            
+            <div class="main">
+                <div  class="topLegend"></div>
+                <div class="infoHeader">
+                   
+                    <h2 class="candRole"></h2>
+                </div>
+                <div class="candInfo">
+                   <div class="infoContainer"> 
+                    <span class ="label num"></span>
+                    <div class="candNums">
+                        <!-- <div class="candNum numTurn"></div>
+                        <div class="candNum"></div>
+                        <div class="candNum"></div>
+                        <div class="candNum"></div> -->
+                </div>
+                </div>
+                <div class="infoContainer">
+                    
+                    <span class="label mainNameLabel"></span>
+                    <div class="mainCandName"></div>
+                </div>
+                <div class="infoContainer" > <span class="label party-label"></span>
+                    <div class="partyValue"></div></div>
+            
+                <div class="subsNames">
+                    <div>
+                    <span class="label"></span>
+                    <div class="subsName"></div>
+                </div>
+                 <div>
+                    <span class="label"></span>
+                    <div class="subsName"></div>
+                 </div>
+                </div>
+               
+               
+                </div>
+            
+
+                <div class="msg"></div>
+            </div>
+            <div style="display: none;" class="imgsArea">
+                <div class="mainImgcontainer">
+                    <img src="images/91001_basquete.jpg" alt="">
+                    <span></span>
+                </div>
+                <div class="substituteImgs">
+                    <div class="imgContainer">
+                        <img src="" alt="">
+                        <span></span>
+                    </div><div class="imgContainer">
+                        <img src="" alt="">
+                        <span></span>
+                    </div>
+                </div>
+               
+            </div>
+       
+            <div class="screenFooter" style="display: none;">
+               <div>
+                <p>Aperte a tecla:</p>
+                <p><strong>CONFIRMA</strong> para <strong>CONFIRMAR</strong> este voto</p>
+                <p><strong>CORRIGE</strong> para <strong>REINICIAR</strong> este voto</p>
+            </div>
+            <div class="legendsVoteAd" style="display:none;"><p>(Voto na legenda)</p></div>
+            </div>
+
+
+            <div class="whiteVote" style="display: none;">Voto em branco</div>
+            <div class="finalVote"><span class="finalSpan">Fim</span>
+            <span>votou</span>
+            </div>
+
+        </div>
+        <div class="keyboard">
+            <div class="nums-btns">
+                <div   class="button numbtn">1</div>
+                <div class="button numbtn">2</div>
+                <div class="button numbtn">3</div>
+                <div class="button numbtn">4</div>
+                <div class="button numbtn">5</div>
+                <div class="button numbtn">6</div>
+                <div class="button numbtn">7</div>
+                <div class="button numbtn">8</div>
+                <div class="button numbtn">9</div>
+                <div class="button numbtn">0</div>
+            </div>
+            <div class="final-btns">
+                <div class="button whiteVoteBtn">branco</div>
+                <div class="button correct">corrige</div>
+                <div class="button confirm">confirma</div>
+            </div>
+        </div>
+    </div>
+    <audio class="buttonAudio"  src="audio/buttonAudio.mp3"></audio>
+    <audio class="confirmAudio"  src="audio/vote.mp3"></audio>
+    <audio class="finalAudio"  src="audio/finalVote.mp3"></audio>
+    <script src='candidates.js'></script>
+    <script src='script.js'></script>
+</body>
+
+</html>

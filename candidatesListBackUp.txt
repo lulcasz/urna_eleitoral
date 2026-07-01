@@ -1,0 +1,102 @@
+senator: [
+        {
+            id: 911,
+            name: "Natação",
+            party: 91,
+            img: "images/911_natacao.jpg",
+
+            substitutes: [
+                {
+                    name: "Esgrima",
+                    img: "images/911_esgrima.jpg",
+                },
+                {
+                    name: "Rúgbe",
+                    img: "images/911_rugbe.jpg",
+                }
+
+            ]
+
+        },
+        {
+            id: 921,
+            name: "Samba",
+            party: 92,
+            img: "images/921_samba.jpg",
+
+            substitutes: [
+                {
+                    name: "Tango",
+                    img: "images/921_tango.jpg",
+                },
+                {
+                    name: "Música Disco",
+                    img: "images/921_musica_disco.jpg",
+                }
+
+            ]
+
+        },
+        {
+            id: 931,
+            name: "Enfermeira",
+            party: 93,
+            img: "images/931_enfermeira.jpg",
+
+            substitutes: [
+                {
+                    name: "Aeromoça",
+                    img: "images/931_aeromoca.jpg",
+                },
+                {
+                    name: "Detetive",
+                    img: "images/931_detetive.jpg",
+                }
+
+            ]
+
+        },
+        {
+            id: 941,
+            name: "Festa Junina",
+            party: 94,
+            img: "images/941_festa_junina.jpg",
+
+            substitutes: [
+                {
+                    name: "Lavagem do Bonfim",
+                    img: "images/941_lavagem_do_bonfim.jpg",
+                },
+                {
+                    name: "Dia das bruxas",
+                    img: "images/941_dia_das_bruxas.jpg",
+                }
+
+            ]
+
+        },
+        {
+            id: 951,
+            name: "Saci Pererê",
+            party: 94,
+            img: "images/951_saci.jpg",
+
+            substitutes: [
+                {
+                    name: "Caipora",
+                    img: "images/951_caipora.jpg",
+                },
+                {
+                    name: "Mãe do Ouro ",
+                    img: "images/951_mae_doouro.jpg.jpg",
+                }
+
+            ]
+
+        }
+
+
+
+    ]
+
+
